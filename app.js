@@ -3,7 +3,7 @@ const app = express();
 const PORT = 3000;
 const postRouter = require('./routers/posts.js');
 
-// Registra il router con il prefisso '/posts'
+
 app.use('/posts', postRouter);
 
 app.listen(PORT, () => {
